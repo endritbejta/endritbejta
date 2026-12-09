@@ -123,5 +123,5 @@ I came to software from electrical engineering: managing infrastructure projects
 <br/>
 
 <p>
-  <sub><code>Open to software engineering roles across frontend and commerce platforms · endrit.bejta@hotmail.com</code></sub>
+  <sub><code>Open to software development opportunities across various technologies and platforms · endrit.bejta@hotmail.com</code></sub>
 </p>
